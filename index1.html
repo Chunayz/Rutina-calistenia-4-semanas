@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Rutina 85kg" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Rutina 85kg" />
+  <meta name="description" content="Rutina Híbrida 85 kg: Calistenia + Gimnasio, Pino, Pierna Completa, Core y Viernes Adaptativo." />
+  <title>Rutina Híbrida 85 kg</title>
+
+  <!-- Favicon e icono SVG de alta resolución -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2314b8a6'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='%230f172a'/%3E%3Crect x='5' y='5' width='118' height='118' rx='24' fill='none' stroke='url(%23g)' stroke-width='5'/%3E%3Cpath d='M28 52h72M36 42v20M92 42v20' stroke='%2314b8a6' stroke-width='7' stroke-linecap='round'/%3E%3Ctext x='64' y='96' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='30' fill='%23f8fafc'%3E85KG%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2314b8a6'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='%230f172a'/%3E%3Crect x='8' y='8' width='164' height='164' rx='34' fill='none' stroke='url(%23g)' stroke-width='7'/%3E%3Cpath d='M40 72h100M52 58v28M128 58v28' stroke='%2314b8a6' stroke-width='10' stroke-linecap='round'/%3E%3Ctext x='90' y='134' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='42' fill='%23f8fafc'%3E85KG%3C/text%3E%3C/svg%3E" />
+
+  <!-- Manifest dinámico PWA -->
+  <script>
+    (function initPWAManifest() {
+      try {
+        const iconDataUri = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2314b8a6'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%230f172a'/%3E%3Crect x='20' y='20' width='472' height='472' rx='96' fill='none' stroke='url(%23g)' stroke-width='18'/%3E%3Cpath d='M116 204h280M148 164v80M364 164v80' stroke='%2314b8a6' stroke-width='26' stroke-linecap='round'/%3E%3Ctext x='256' y='380' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='118' fill='%23f8fafc'%3E85KG%3C/text%3E%3C/svg%3E";
+        const manifestObj = {
+          name: "Rutina Híbrida 85 kg",
+          short_name: "Rutina 85kg",
+          description: "Rutina Híbrida Calistenia + Gimnasio para 85 kg: Pino, Dominadas Pronas, Pierna Completa y Viernes Adaptativo.",
+          start_url: "./",
+          display: "standalone",
+          orientation: "portrait",
+          background_color: "#0f172a",
+          theme_color: "#0f172a",
+          icons: [
+            { src: iconDataUri, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
+            { src: iconDataUri, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
+          ]
+        };
+        const blob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("link");
+        link.rel = "manifest";
+        link.href = url;
+        document.head.appendChild(link);
+      } catch (e) {
+        console.warn("Manifest dinámico no disponible:", e);
+      }
+    })();
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    html, body {
+      overscroll-behavior-y: none;
+      -webkit-tap-highlight-color: transparent;
+      background-color: #020617;
+    }
+    .pt-safe {
+      padding-top: max(0.75rem, var(--safe-top));
+    }
+    .pb-safe {
+      padding-bottom: max(0.5rem, var(--safe-bottom));
+    }
+    .main-bottom-space {
+      padding-bottom: calc(9.8rem + var(--safe-bottom));
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    ::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #14b8a6;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-teal-500/30 selection:text-teal-200 main-bottom-space">
+
+  <!-- ===================================================================== -->
+  <!-- CABECERA SUPERIOR NATIVA PWA                                          -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 bg-slate-900/95 backdrop-blur-md border-b border-slate-800/90 pt-safe shadow-xl">
+    <div class="max-w-4xl mx-auto px-4 pb-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-2xl bg-slate-950 border border-teal-500/40 flex flex-col items-center justify-center shrink-0 shadow-inner">
+          <span class="text-[10px] font-black tracking-tighter text-teal-400 leading-none">85KG</span>
+          <span class="w-5 h-0.5 bg-amber-400 rounded-full mt-1"></span>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <h1 class="text-base sm:text-lg font-black tracking-tight text-white truncate">
+              Rutina Híbrida 85 kg
+            </h1>
+            <span class="hidden sm:inline-flex px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-teal-500/15 text-teal-400 border border-teal-500/30">
+              DOMINADAS PRONAS
+            </span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slate-400 truncate">
+            L–V Híbrido · Sáb–Dom Descanso Activo · Viernes Adaptativo
+          </p>
+        </div>
+      </div>
+
+      <button
+        onclick="openInstallShareModal()"
+        class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-teal-500 to-teal-400 hover:from-teal-400 hover:to-teal-300 active:scale-95 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-teal-500/20 transition cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+        </svg>
+        <span>Instalar / Compartir</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- CONTENIDO PRINCIPAL POR PESTAÑAS                                      -->
+  <!-- ===================================================================== -->
+  <main class="max-w-4xl mx-auto px-4 pt-4 space-y-5">
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- PESTAÑA 1: RUTINA                                                   -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="tab-view-rutina" class="space-y-4">
+      <!-- Selector de Días (Lun - Dom) -->
+      <div class="p-3 rounded-2xl bg-slate-900/95 border border-slate-800 shadow-md">
+        <div class="flex items-center justify-between mb-2 px-1">
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">Calendario Semanal</span>
+          <span id="day-creatine-pill" class="text-[11px] font-extrabold text-amber-300">Creatina: 7–8 g</span>
+        </div>
+        <div id="day-selector-strip" class="grid grid-cols-7 gap-1.5">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+      <!-- Calentamiento Fijo Previo de 8 Minutos -->
+      <div class="rounded-2xl bg-slate-900/95 border border-teal-500/30 overflow-hidden shadow-md">
+        <button
+          onclick="toggleWarmupAccordion()"
+          class="w-full px-4 py-3 flex items-center justify-between gap-2 text-left hover:bg-slate-800/40 transition cursor-pointer"
+        >
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-teal-500/15 border border-teal-500/30 flex items-center justify-center text-teal-400 font-black text-xs shrink-0">
+              8m
+            </span>
+            <div>
+              <h2 class="text-xs sm:text-sm font-extrabold text-white">Calentamiento Previo Fijo (8 min)</h2>
+              <p class="text-[11px] text-slate-400">4 min movilidad articular + 4 min activación específica</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="warmup-badge-count" class="px-2 py-0.5 rounded-lg bg-slate-950 border border-slate-800 text-[11px] font-bold text-teal-400">0/4</span>
+            <svg id="warmup-arrow" class="w-4 h-4 text-slate-400 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </button>
+
+        <div id="warmup-accordion-body" class="hidden px-4 pb-4 pt-1 border-t border-slate-800/80 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] text-slate-400">Bloques previos (4m movilidad + 4m activación):</span>
+            <button onclick="startRestTimer(480, 'Calentamiento 8 min')" class="px-2.5 py-1 rounded-lg bg-teal-500/15 hover:bg-teal-500/25 text-teal-300 border border-teal-500/30 text-[11px] font-extrabold transition cursor-pointer">
+              ⏱ Timer 8:00
+            </button>
+          </div>
+          <div id="warmup-items-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <!-- Generado por JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta Resumen del Día + Barra de Progreso -->
+      <div id="day-overview-card" class="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 border border-slate-800 shadow-lg">
+        <!-- Generado por JS -->
+      </div>
+
+      <!-- Selector Adaptativo del Viernes (Guardado en localStorage) -->
+      <div id="friday-adaptive-panel" class="hidden p-4 sm:p-5 rounded-2xl bg-slate-900 border border-amber-400/40 shadow-xl space-y-4">
+        <div>
+          <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30 mb-1">
+            Viernes Flexible · Según Tu Estado Hoy
+          </span>
+          <h3 class="text-base sm:text-lg font-black text-white">¿Cómo te sientes hoy viernes?</h3>
+          <p class="text-xs text-slate-400 mt-0.5">Elige tu modo y la sesión se adapta automáticamente (guardado en el dispositivo).</p>
+        </div>
+
+        <!-- 3 Modos de Estado / Sensación del Viernes -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="friday-mood-buttons">
+          <button
+            onclick="selectFridayMood('fresco')"
+            data-mood="fresco"
+            class="f-mood-btn p-3 rounded-xl border text-left transition cursor-pointer"
+          >
+            <span class="block text-xs font-black">1. Fresco / Reto de la semana</span>
+            <span class="block text-[11px] opacity-80 mt-0.5">Pino Heel Pulls + Reto Tom Holland + Plancha lateral</span>
+          </button>
+
+          <button
+            onclick="selectFridayMood('pausado')"
+            data-mood="pausado"
+            class="f-mood-btn p-3 rounded-xl border text-left transition cursor-pointer"
+          >
+            <span class="block text-xs font-black">2. Bien pero sin cronómetro a tope</span>
+            <span class="block text-[11px] opacity-80 mt-0.5">Pino + 4–5 rondas pausadas (60–90s) + polea/lateral</span>
+          </button>
+
+          <button
+            onclick="selectFridayMood('cansado')"
+            data-mood="cansado"
+            class="f-mood-btn p-3 rounded-xl border text-left transition cursor-pointer"
+          >
+            <span class="block text-xs font-black">3. Cansado / Fatiga o carga articular</span>
+            <span class="block text-[11px] opacity-80 mt-0.5">Pino suave sin fallo + Core controlado + Descarga 12–15m</span>
+          </button>
+        </div>
+
+        <!-- Sub-selector de Semana y Cronómetro AMRAP (Visible en Modo 1: Fresco / Reto de la semana) -->
+        <div id="friday-amrap-controls" class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <span class="text-xs font-extrabold text-amber-300">Semana del ciclo para el Reto Tom Holland:</span>
+            <div class="grid grid-cols-4 gap-1.5">
+              <button onclick="setFridayWeek(1)" data-fw="1" class="fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer">Sem 1</button>
+              <button onclick="setFridayWeek(2)" data-fw="2" class="fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer">Sem 2</button>
+              <button onclick="setFridayWeek(3)" data-fw="3" class="fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer">Sem 3</button>
+              <button onclick="setFridayWeek(4)" data-fw="4" class="fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer">Sem 4</button>
+            </div>
+          </div>
+
+          <div id="friday-week-info" class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-300 leading-relaxed"></div>
+
+          <!-- Reloj AMRAP + Contador de Rondas -->
+          <div class="p-3.5 rounded-2xl bg-slate-900 border border-teal-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-5">
+              <div class="text-center">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Reloj AMRAP</span>
+                <span id="amrap-timer-text" class="text-3xl font-black font-mono text-teal-400">12:00</span>
+              </div>
+              <div class="h-10 w-px bg-slate-800"></div>
+              <div class="text-center">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Rondas Limpias</span>
+                <div class="flex items-center gap-2 mt-0.5">
+                  <button onclick="adjustAmrapRounds(-1)" class="w-8 h-8 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-black text-base flex items-center justify-center cursor-pointer">−</button>
+                  <span id="amrap-rounds-text" class="text-2xl font-black text-amber-400 w-8 text-center">0</span>
+                  <button onclick="adjustAmrapRounds(1)" class="w-8 h-8 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-black text-base flex items-center justify-center cursor-pointer">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-2 w-full sm:w-auto">
+              <button id="amrap-play-btn" onclick="toggleAmrapTimer()" class="px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold text-xs transition cursor-pointer">
+                ▶ Iniciar
+              </button>
+              <button onclick="resetAmrapTimer()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs transition cursor-pointer">
+                ↺ Reiniciar
+              </button>
+              <button onclick="saveAmrapToProgress()" class="px-3 py-2 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 text-amber-300 border border-amber-400/30 font-bold text-xs transition cursor-pointer">
+                💾 Guardar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guía Resumida del Modo Seleccionado -->
+        <div id="friday-mood-summary" class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 leading-relaxed"></div>
+      </div>
+
+      <!-- Lista de Ejercicios del Día -->
+      <div id="day-exercises-container" class="space-y-3.5">
+        <!-- Generado por JS -->
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- PESTAÑA 2: VÍDEOS                                                   -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="tab-view-videos" class="hidden space-y-4">
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-slate-800 space-y-3">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-400">Biblioteca Técnica Verificada</span>
+          <h2 class="text-lg sm:text-xl font-black text-white mt-0.5">Vídeos de Ejecución por Ejercicio</h2>
+          <p class="text-xs text-slate-400 mt-0.5">
+            Filtra por grupo muscular o modalidad. Todos los tirones verticales en barra usan agarre prono.
+          </p>
+        </div>
+
+        <div id="video-filters-bar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+      <div id="videos-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Generado por JS -->
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- PESTAÑA 3: PROGRESO                                                 -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="tab-view-progreso" class="hidden space-y-5">
+      <!-- Marcas Personales: Inicial vs Actual vs Objetivo 4 Semanas -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-slate-800 space-y-3.5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-400">Evolución a 4 Semanas (85 kg)</span>
+            <h2 class="text-lg sm:text-xl font-black text-white mt-0.5">Marcas Personales y Objetivos</h2>
+          </div>
+          <div class="flex items-center gap-2 self-start sm:self-center">
+            <button onclick="copyProgressSummary()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-teal-500/15 hover:bg-teal-500/25 text-teal-300 border border-teal-500/30 text-xs font-extrabold transition cursor-pointer">
+              <span>📋 Copiar Resumen</span>
+            </button>
+            <button onclick="exportProgressJSON()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 border border-amber-400/30 text-xs font-extrabold transition cursor-pointer">
+              <span>⬇ Exportar JSON</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="pr-benchmarks-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+      <!-- Registro Interactivo Semanas 1 a 4 -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-slate-800 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">Cuaderno de Cargas (Semanas 1–4)</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-white mt-0.5">Apunta Kg / Segundos y Reps por Serie</h3>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <select id="prog-week-select" onchange="renderProgressLogger()" class="bg-slate-950 border border-slate-700 focus:border-teal-500 rounded-xl px-3 py-2 text-xs font-bold text-white focus:outline-none">
+              <option value="W1">Semana 1</option>
+              <option value="W2">Semana 2</option>
+              <option value="W3">Semana 3</option>
+              <option value="W4">Semana 4</option>
+            </select>
+            <select id="prog-day-select" onchange="renderProgressLogger()" class="bg-slate-950 border border-slate-700 focus:border-teal-500 rounded-xl px-3 py-2 text-xs font-bold text-white focus:outline-none">
+              <option value="lunes">Lunes · Pino + Espalda/Hombro/Core</option>
+              <option value="martes">Martes · Pierna A + Core</option>
+              <option value="miercoles">Miércoles · Pecho + Tríceps + Hombro</option>
+              <option value="jueves">Jueves · Pierna B + Core</option>
+              <option value="viernes">Viernes · Adaptativo / Reto</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="session-volume-banner" class="p-3 rounded-xl bg-slate-950 border border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <!-- Generado por JS -->
+        </div>
+
+        <div id="progress-logger-list" class="space-y-3">
+          <!-- Generado por JS -->
+        </div>
+
+        <div class="pt-2 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <button onclick="resetProgressData()" class="px-3 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/30 text-xs font-bold transition cursor-pointer">
+            🗑 Reiniciar Registro
+          </button>
+          <span class="text-[11px] text-slate-400">Guardado automático en el teléfono (<code class="text-teal-400">localStorage</code>)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- PESTAÑA 4: GUÍA Y CREATINA                                          -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="tab-view-guia" class="hidden space-y-5">
+      <!-- Protocolo de Creatina -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-amber-400/30 space-y-3.5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">Suplementación · Atleta 85 kg</span>
+            <h2 class="text-lg sm:text-xl font-black text-white mt-0.5">Protocolo Diario de Creatina</h2>
+          </div>
+          <span class="px-2.5 py-1 rounded-xl bg-amber-400/15 text-amber-300 border border-amber-400/30 text-xs font-extrabold">
+            Monohidrato
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-4 rounded-xl bg-slate-950 border border-teal-500/30">
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-teal-400">Lunes a Viernes · Días de Entreno</span>
+            <p class="text-2xl font-black text-white mt-1">7–8 g / día</p>
+            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+              Apoya la resíntesis de ATP en dominadas pronas, fondos, press inclinado, pino y pierna pesada manteniendo buena hidratación.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">Sábado y Domingo · Descanso Activo</span>
+            <p class="text-2xl font-black text-white mt-1">5–6 g / día</p>
+            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+              Dosis de mantenimiento en tus jornadas de caminata/patines suaves y movilidad para sostener las reservas musculares.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nueva Estructura Semanal y Reglas Clave -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-slate-800 space-y-3">
+        <h3 class="text-base sm:text-lg font-extrabold text-white">Por Qué Funciona Este Calendario (L–V + Sáb/Dom Libre)</h3>
+        <div class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
+            <p class="font-extrabold text-teal-400 mb-1">1. Lunes Ligero y Técnico + Miércoles de Pecho y Tríceps</p>
+            <p>El lunes se centra en el pino fresco, dominadas pronas estrictas, remo con apoyo al pecho, elevaciones laterales y plancha RKC. El miércoles recibe su propio bloque de fondos, flexiones, press inclinado, tríceps en polea y face pulls tras el día de pierna del martes.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
+            <p class="font-extrabold text-amber-300 mb-1">2. Viernes Adaptativo Según Sensación</p>
+            <p>No todos los viernes exigen un reto máximo: puedes elegir entre <strong>Fresco / Reto de la semana</strong> (12m AMRAP, descarga o test 20m), <strong>Bien pero sin cronómetro a tope</strong> (4–5 rondas pausadas de 60–90 s + polea/lateral) o <strong>Cansado / Fatiga o carga articular</strong> (pino suave sin fallo + core + descarga de 12–15 min).</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
+            <p class="font-extrabold text-teal-400 mb-1">3. Sábado y Domingo de Descanso Activo</p>
+            <p>Caminata o patines suaves (45–90 min) y movilidad/estiramientos (15 min) permiten descargar muñecas, codos y hombros sin perder el ritmo de recomposición.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Acceso Rápido a Instalar / Compartir -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-teal-500/30 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <h3 class="text-base font-extrabold text-white">Anclar en el Móvil o Compartir</h3>
+          <p class="text-xs text-slate-400 mt-0.5">Guarda esta app en tu pantalla de inicio o envía el resumen/archivo.</p>
+        </div>
+        <button onclick="openInstallShareModal()" class="px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold text-xs sm:text-sm transition cursor-pointer shrink-0">
+          📲 Abrir Instalar / Compartir
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- BARRA FLOTANTE DE TEMPORIZADOR + NAVEGACIÓN INFERIOR FIJA TIPO APP     -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-slate-900/95 backdrop-blur-md border-t border-slate-800 pb-safe shadow-2xl">
+    <div class="max-w-4xl mx-auto px-3 pt-2 pb-1.5 border-b border-slate-800/80 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-2 h-2 rounded-full bg-teal-400 shrink-0" id="rest-pulse-dot"></span>
+        <span id="rest-timer-label" class="text-[11px] text-slate-400 truncate">Descanso:</span>
+        <span id="rest-timer-clock" class="text-sm font-black font-mono text-white">00:00</span>
+      </div>
+      <div class="flex items-center gap-1">
+        <button onclick="startRestTimer(60, 'Descanso 60s')" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-teal-500/20 text-slate-200 hover:text-teal-300 text-[11px] font-extrabold transition cursor-pointer">60s</button>
+        <button onclick="startRestTimer(90, 'Descanso 90s')" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-teal-500/20 text-slate-200 hover:text-teal-300 text-[11px] font-extrabold transition cursor-pointer">90s</button>
+        <button onclick="startRestTimer(120, 'Descanso 2m')" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-teal-500/20 text-slate-200 hover:text-teal-300 text-[11px] font-extrabold transition cursor-pointer">2m</button>
+        <button onclick="startRestTimer(150, 'Descanso 2m30s')" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-teal-500/20 text-slate-200 hover:text-teal-300 text-[11px] font-extrabold transition cursor-pointer">2m30s</button>
+        <button onclick="stopRestTimer()" class="px-2 py-1 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 text-[11px] font-extrabold transition cursor-pointer">✕</button>
+      </div>
+    </div>
+
+    <nav aria-label="Navegación principal" class="max-w-4xl mx-auto grid grid-cols-4 px-2 pt-1.5 pb-1">
+      <button onclick="switchBottomTab('rutina')" id="nav-btn-rutina" class="nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+        </svg>
+        <span class="text-[11px] font-extrabold">Rutina</span>
+      </button>
+
+      <button onclick="switchBottomTab('videos')" id="nav-btn-videos" class="nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <span class="text-[11px] font-extrabold">Vídeos</span>
+      </button>
+
+      <button onclick="switchBottomTab('progreso')" id="nav-btn-progreso" class="nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+        </svg>
+        <span class="text-[11px] font-extrabold">Progreso</span>
+      </button>
+
+      <button onclick="switchBottomTab('guia')" id="nav-btn-guia" class="nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <span class="text-[11px] font-extrabold">Guía y Creatina</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: INSTALAR EN PANTALLA DE INICIO Y COMPARTIR                     -->
+  <!-- ===================================================================== -->
+  <div id="install-share-modal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-3xl shadow-2xl overflow-hidden my-4">
+      <div class="px-5 py-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-teal-400">PWA Móvil Nativa</span>
+          <h2 class="text-lg font-black text-white">Instalar y Compartir App</h2>
+        </div>
+        <button onclick="closeInstallShareModal()" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold flex items-center justify-center cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button
+            onclick="shareAppOrRoutine()"
+            class="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-teal-500/20 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+            </svg>
+            <span>Compartir App / Rutina</span>
+          </button>
+
+          <button
+            onclick="downloadPortableHTML()"
+            class="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 border border-amber-400/30 font-extrabold text-xs sm:text-sm transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span>Descargar (.html)</span>
+          </button>
+        </div>
+
+        <div id="native-install-banner" class="hidden p-3.5 rounded-2xl bg-teal-500/15 border border-teal-500/40 flex items-center justify-between gap-3">
+          <span class="text-xs font-bold text-teal-200">Instalación directa disponible:</span>
+          <button onclick="triggerNativeInstall()" class="px-3.5 py-2 rounded-xl bg-teal-500 text-slate-950 font-extrabold text-xs shrink-0 cursor-pointer">
+            Instalar ahora
+          </button>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2.5 text-[11px] text-slate-300">
+          <p class="font-extrabold text-teal-400">Cómo anclarla en tu móvil:</p>
+          <p><strong>Android (Chrome):</strong> Abre el enlace HTTPS en Chrome → menú <strong>⋮</strong> → <strong>Añadir a pantalla principal</strong> o <strong>Instalar aplicación</strong>. Si abres el archivo local desde Descargas, ábrelo con Chrome o súbelo a un enlace HTTPS para que funcione como PWA.</p>
+          <p><strong>iPhone (Safari):</strong> Abre en Safari → botón <strong>Compartir</strong> → <strong>Añadir a pantalla de inicio</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notificación -->
+  <div id="toast-notification" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-2xl bg-slate-900 border border-teal-500/50 text-white text-xs font-extrabold shadow-2xl whitespace-nowrap"></div>
+
+  <script>
+    // =========================================================================
+    // 1. BIBLIOTECA DE VÍDEOS VERIFICADOS EN ESPAÑOL
+    // =========================================================================
+    const VIDEOS_DB = [
+      { id: 'pino-pared', title: 'Pino pecho a pared / Heel Pulls', group: 'Pino y Core', modality: 'Calistenia', ytId: 'Z9BV5DrOd3U', altYtId: 'hdQRNuZs-HA', tip: 'Manos al ancho de hombros, empuja fuerte el suelo, bloquea costillas y despega talones con los dedos.' },
+      { id: 'dominadas-pronas', title: 'Dominadas pronas estrictas / pausa', group: 'Torso', modality: 'Calistenia', ytId: 'YoQlO1lt_7I', altYtId: 'BT3CSQKeEww', tip: 'Agarre prono (palmas al frente), pecho hacia la barra y bajada controlada sin balanceo.' },
+      { id: 'fondos-paralelas', title: 'Fondos en paralelas', group: 'Torso', modality: 'Calistenia', ytId: 'cvyZAIa7heU', tip: 'Inclina ligeramente el tronco, baja hasta 90° en codos y sube sin rebote.' },
+      { id: 'remo-maquina', title: 'Remo en máquina apoyo pecho', group: 'Torso', modality: 'Máquina', ytId: 'rGeBwjJC8nU', tip: 'Pecho apoyado para aislar espalda media sin fatigar la zona lumbar.' },
+      { id: 'press-inclinado', title: 'Press inclinado máquina / multipower', group: 'Torso', modality: 'Máquina', ytId: 'MxCYpGZfLDQ', tip: 'Escápulas retraídas, codos a 45° y empuje limpio sin cargar muñecas.' },
+      { id: 'elevaciones-laterales', title: 'Elevaciones laterales polea baja', group: 'Torso', modality: 'Polea', ytId: 'SaoW-iSUxfk', tip: 'Tensión continua del deltoide lateral sin encoger trapecios.' },
+      { id: 'plancha-rkc', title: 'Plancha abdominal RKC', group: 'Pino y Core', modality: 'Calistenia', ytId: '6k6VilvKVO4', tip: 'Retroversión pélvica y contracción máxima de abdomen, glúteos y cuádriceps.' },
+      { id: 'prensa-inclinada', title: 'Prensa inclinada / Hack', group: 'Pierna', modality: 'Máquina', ytId: 'KdT2g0iSdG0', tip: 'Bajada controlada en 3 s sin despegar el sacro y empuje firme con toda la planta.' },
+      { id: 'sentadilla-bulgara', title: 'Sentadilla búlgara', group: 'Pierna', modality: 'Híbrido', ytId: 'Xfa3Ql_NwmE', tip: 'Descenso vertical controlado y rodilla delantera alineada con el pie.' },
+      { id: 'extension-cuadriceps', title: 'Extensión de cuádriceps', group: 'Pierna', modality: 'Máquina', ytId: 'N-euKPQgO84', tip: 'Pausa de 1 segundo arriba apretando el cuádriceps y bajada lenta.' },
+      { id: 'elevaciones-piernas', title: 'Elevaciones piernas colgado', group: 'Pino y Core', modality: 'Calistenia', ytId: '98oNxE56i3g', tip: 'Enrolla la pelvis hacia arriba sin balancear el cuerpo.' },
+      { id: 'crunch-polea', title: 'Crunch en polea alta', group: 'Pino y Core', modality: 'Polea', ytId: 'p-kdPTKDgNs', tip: 'Flexiona la columna acercando costillas a la pelvis con carga progresiva.' },
+      { id: 'flexiones-estrictas', title: 'Flexiones estrictas', group: 'Torso', modality: 'Calistenia', ytId: 'WjdE5DLGDdo', tip: 'Cuerpo en bloque, pecho rozando el suelo y empuje completo.' },
+      { id: 'extensiones-triceps', title: 'Extensiones tríceps cuerda', group: 'Torso', modality: 'Polea', ytId: 'FELcywKlkqE', tip: 'Codos fijos a los costados y extensión completa para reforzar bloqueo en pino.' },
+      { id: 'face-pulls', title: 'Face pulls polea alta', group: 'Torso', modality: 'Polea', ytId: 'sVWAZaYydRo', tip: 'Tira hacia la frente con rotación externa para salud del manguito rotador.' },
+      { id: 'hollow-body', title: 'Hollow body hold', group: 'Pino y Core', modality: 'Calistenia', ytId: 'E58napCEGEw', tip: 'Zona lumbar pegada al suelo en todo momento; postura base del pino.' },
+      { id: 'curl-femoral', title: 'Curl femoral tumbado', group: 'Pierna', modality: 'Máquina', ytId: '9xbBr5Ytl8c', tip: 'Cadera fija contra el banco y excéntrica controlada de 3 segundos.' },
+      { id: 'hip-thrust', title: 'Hip Thrust en máquina', group: 'Pierna', modality: 'Máquina', ytId: 'HCuDBzeh0F8', tip: 'Pausa arriba apretando glúteos sin hiperextender la zona lumbar.' },
+      { id: 'rueda-abdominal', title: 'Rueda abdominal', group: 'Pino y Core', modality: 'Calistenia', ytId: 'fJ0ulh6Gfa8', tip: 'Anti-extensión estricta manteniendo glúteos activos y lumbar neutra.' }
+    ];
+
+    // =========================================================================
+    // 2. CALENTAMIENTO FIJO PREVIO DE 8 MINUTOS (4m MOVILIDAD + 4m ACTIVACIÓN)
+    // =========================================================================
+    const WARMUP_BLOCKS = [
+      { id: 'wu1', title: 'Movilidad muñecas y hombros (2 min)', desc: 'Apoyos suaves de muñeca (frente/dorso/lateral) + rotaciones de hombros' },
+      { id: 'wu2', title: 'Movilidad torácica, cadera y tobillo (2 min)', desc: 'Extensión torácica + movilidad 90/90 de cadera y dorsiflexión de tobillo' },
+      { id: 'wu3', title: 'Activación tracción (2 rondas · 2 min)', desc: '20 s dead hang en barra + 8 scapular pull-ups con agarre prono' },
+      { id: 'wu4', title: 'Activación empuje y pierna (2 rondas · 2 min)', desc: '8 flexiones escapulares + 10 sentadillas al aire controladas' }
+    ];
+
+    // =========================================================================
+    // 3. RUTINA SEMANAL REORGANIZADA (LUN–VIE ENTRENO / SÁB–DOM DESCANSO ACTIVO)
+    // =========================================================================
+    const ROUTINE_DAYS = [
+      {
+        id: 'lunes',
+        short: 'Lun',
+        title: 'Lunes: Pino + Espalda y Hombro lateral + Core',
+        subtitle: 'Sesión ligera y técnica (sin fondos ni press inclinado pesados)',
+        focus: 'Pino · Espalda · Hombro Lateral · Core',
+        creatine: '7–8 g Creatina',
+        exercises: [
+          { id: 'lun-1', name: 'Pino de pecho a pared', modality: 'Calistenia', sets: 4, reps: '15–25 s', restSec: 75, restLabel: '60–90 s', videoId: 'pino-pared', note: 'Al inicio fresco y lejos del fallo. Empuja fuerte el suelo y mantén la línea.' },
+          { id: 'lun-2', name: 'Dominadas pronas estrictas', modality: 'Calistenia', sets: 4, reps: '4–6 reps', restSec: 150, restLabel: '2,5–3 min', videoId: 'dominadas-pronas', note: 'Agarre prono estricto, barbilla sobre la barra y bajada controlada (RIR 1–2).' },
+          { id: 'lun-3', name: 'Remo en máquina con apoyo al pecho', modality: 'Máquina', sets: 3, reps: '10–12 reps', restSec: 90, restLabel: '90 s', videoId: 'remo-maquina', note: 'Pecho apoyado en el pad para aislar espalda media sin cargar la lumbar.' },
+          { id: 'lun-4', name: 'Elevaciones laterales en polea baja', modality: 'Polea', sets: 3, reps: '12–15 reps', restSec: 75, restLabel: '60–90 s', videoId: 'elevaciones-laterales', note: 'Tensión continua en el deltoide lateral sin encoger trapecios.' },
+          { id: 'lun-5', name: 'Plancha abdominal RKC', modality: 'Calistenia', sets: 3, reps: '35–45 s', restSec: 60, restLabel: '60 s', videoId: 'plancha-rkc', note: 'Contracción máxima de abdomen, glúteos y cuádriceps.' }
+        ]
+      },
+      {
+        id: 'martes',
+        short: 'Mar',
+        title: 'Martes: Pierna A (Cuádriceps/Glúteo) + Core',
+        subtitle: 'Sobrecarga progresiva de tren inferior + Elevaciones colgado y Crunch en polea',
+        focus: 'Cuádriceps · Glúteo · Core',
+        creatine: '7–8 g Creatina',
+        exercises: [
+          { id: 'mar-1', name: 'Prensa de piernas inclinada o Sentadilla Hack', modality: 'Máquina', sets: 4, reps: '8–12 reps', restSec: 150, restLabel: '2–2,5 min', videoId: 'prensa-inclinada', note: 'Bajada controlada en 3 s sin despegar el sacro del respaldo.' },
+          { id: 'mar-2', name: 'Sentadilla búlgara con mancuernas o multipower', modality: 'Híbrido', sets: 3, reps: '8–10 / pierna', restSec: 90, restLabel: '90 s', videoId: 'sentadilla-bulgara', note: 'Descenso vertical controlado para cuádriceps, glúteo y estabilidad unilateral.' },
+          { id: 'mar-3', name: 'Extensión de cuádriceps en máquina', modality: 'Máquina', sets: 3, reps: '12–15 reps', restSec: 90, restLabel: '90 s', videoId: 'extension-cuadriceps', note: 'Pausa de 1 s arriba apretando el cuádriceps.' },
+          { id: 'mar-4', name: 'Gemelos de pie en máquina o prensa', modality: 'Máquina', sets: 4, reps: '12–15 reps', restSec: 60, restLabel: '60 s', videoId: 'prensa-inclinada', note: 'Estiramiento de 1–2 s abajo sin rebote + contracción arriba.' },
+          { id: 'mar-5', name: 'Elevaciones de piernas/rodillas colgado en barra', modality: 'Calistenia', sets: 3, reps: '8–12 reps', restSec: 75, restLabel: '60–90 s', videoId: 'elevaciones-piernas', note: 'Enrolla la pelvis hacia arriba sin balancear el cuerpo.' },
+          { id: 'mar-6', name: 'Crunch en polea alta de rodillas', modality: 'Polea', sets: 3, reps: '12–15 reps', restSec: 60, restLabel: '60 s', videoId: 'crunch-polea', note: 'Sobrecarga progresiva abdominal llevando costillas hacia la pelvis.' }
+        ]
+      },
+      {
+        id: 'miercoles',
+        short: 'Mié',
+        title: 'Miércoles: Pecho + Tríceps + Salud de hombro',
+        subtitle: 'Bloque de empuje separado del lunes con energía fresca tras el martes de pierna',
+        focus: 'Pecho · Tríceps · Salud de Hombro',
+        creatine: '7–8 g Creatina',
+        exercises: [
+          { id: 'mie-1', name: 'Fondos en paralelas', modality: 'Calistenia', sets: 4, reps: '5–7 reps', restSec: 150, restLabel: '2,5–3 min', videoId: 'fondos-paralelas', note: 'Baja hasta 90° en codos, pausa breve abajo y sube sin rebote (RIR 1–2).' },
+          { id: 'mie-2', name: 'Flexiones estrictas en suelo o paralelas bajas', modality: 'Calistenia', sets: 3, reps: '10–14 reps', restSec: 90, restLabel: '90 s', videoId: 'flexiones-estrictas', note: 'Cuerpo en bloque, pecho rozando el suelo y empuje limpio.' },
+          { id: 'mie-3', name: 'Press inclinado en máquina o multipower', modality: 'Máquina', sets: 3, reps: '8–12 reps', restSec: 90, restLabel: '90 s', videoId: 'press-inclinado', note: 'Escápulas retraídas y recorrido controlado para pecho superior.' },
+          { id: 'mie-4', name: 'Extensiones de tríceps en polea alta con cuerda', modality: 'Polea', sets: 3, reps: '12–15 reps', restSec: 75, restLabel: '60–90 s', videoId: 'extensiones-triceps', note: 'Codos pegados a los costados y extensión completa.' },
+          { id: 'mie-5', name: 'Face pulls en polea alta', modality: 'Polea', sets: 3, reps: '15 reps', restSec: 60, restLabel: '60 s', videoId: 'face-pulls', note: 'Rotación externa limpia para equilibrar y proteger el hombro.' }
+        ]
+      },
+      {
+        id: 'jueves',
+        short: 'Jue',
+        title: 'Jueves: Pierna B (Femoral/Glúteo) + Core',
+        subtitle: 'Cadena posterior completa + Aductores + Gemelos sentado + Rueda abdominal',
+        focus: 'Femoral · Glúteo · Anti-extensión',
+        creatine: '7–8 g Creatina',
+        exercises: [
+          { id: 'jue-1', name: 'Curl femoral tumbado o sentado en máquina', modality: 'Máquina', sets: 4, reps: '10–12 reps', restSec: 120, restLabel: '2 min', videoId: 'curl-femoral', note: 'Bajada en 3 s sin levantar la cadera del banco.' },
+          { id: 'jue-2', name: 'Hip Thrust en máquina o multipower', modality: 'Máquina', sets: 3, reps: '10–12 reps', restSec: 120, restLabel: '2 min', videoId: 'hip-thrust', note: 'Pausa de 1–2 s arriba apretando glúteos sin hiperextender lumbar.' },
+          { id: 'jue-3', name: 'Zancadas caminando o prensa unilateral', modality: 'Híbrido', sets: 3, reps: '10–12 / pierna', restSec: 90, restLabel: '90 s', videoId: 'sentadilla-bulgara', note: 'Zancada amplia para glúteo e isquios con control total.' },
+          { id: 'jue-4', name: 'Aductores en máquina', modality: 'Máquina', sets: 3, reps: '12–15 reps', restSec: 75, restLabel: '60–90 s', videoId: 'prensa-inclinada', note: 'Volumen de cara interna del muslo y estabilidad de cadera.' },
+          { id: 'jue-5', name: 'Gemelos sentado en máquina', modality: 'Máquina', sets: 3, reps: '15–20 reps', restSec: 60, restLabel: '60 s', videoId: 'prensa-inclinada', note: 'Trabajo directo de sóleo con pausa abajo.' },
+          { id: 'jue-6', name: 'Rueda abdominal (Ab wheel) o Walkouts en plancha', modality: 'Calistenia', sets: 3, reps: '8–12 reps', restSec: 75, restLabel: '60–90 s', videoId: 'rueda-abdominal', note: 'Anti-extensión estricta manteniendo glúteos activos y lumbar neutra.' }
+        ]
+      },
+      {
+        id: 'viernes',
+        short: 'Vie',
+        title: 'Viernes: Sesión Adaptativa Según Tu Estado',
+        subtitle: 'Selecciona arriba si vas Fresco/Reto, Bien sin cronómetro a tope o Cansado',
+        focus: 'Modo Adaptativo · Dominadas Pronas',
+        creatine: '7–8 g Creatina',
+        exercises: [] // Se rellena dinámicamente según el modo del viernes elegido
+      },
+      {
+        id: 'sabado',
+        short: 'Sáb',
+        title: 'Sábado: Descanso Activo',
+        subtitle: 'Caminata o patines suaves (45–90 min) + movilidad y estiramientos (15 min)',
+        focus: 'Descanso Activo Libre',
+        creatine: '5–6 g Creatina',
+        exercises: [
+          { id: 'sab-1', name: 'Caminata o patines suaves', modality: 'Calistenia', sets: 1, reps: '45–90 min', restSec: 0, restLabel: 'Libre', videoId: 'pino-pared', note: 'Ritmo cómodo para mantener gasto calórico sin fatigar articulaciones.' },
+          { id: 'sab-2', name: 'Movilidad y estiramientos globales', modality: 'Calistenia', sets: 1, reps: '15 min', restSec: 0, restLabel: 'Libre', videoId: 'hollow-body', note: 'Descarga suave de muñecas, hombros, cadera y cadena posterior.' }
+        ]
+      },
+      {
+        id: 'domingo',
+        short: 'Dom',
+        title: 'Domingo: Descanso Activo',
+        subtitle: 'Caminata o patines suaves (45–90 min) + movilidad y estiramientos (15 min)',
+        focus: 'Descanso Activo Libre',
+        creatine: '5–6 g Creatina',
+        exercises: [
+          { id: 'dom-1', name: 'Caminata o patines suaves', modality: 'Calistenia', sets: 1, reps: '45–90 min', restSec: 0, restLabel: 'Libre', videoId: 'pino-pared', note: 'Recuperación activa antes de iniciar la semana del lunes.' },
+          { id: 'dom-2', name: 'Movilidad y estiramientos globales', modality: 'Calistenia', sets: 1, reps: '15 min', restSec: 0, restLabel: 'Libre', videoId: 'hollow-body', note: 'Prepara muñecas y hombros para el bloque de pino del lunes.' }
+        ]
+      }
+    ];
+
+    const FRIDAY_WEEKS = {
+      1: { mins: 12, text: '<strong>Semana 1 (AMRAP 12 min):</strong> Completa el máximo de rondas limpias de 5 dominadas pronas + 10 flexiones + 15 sentadillas en 12 minutos.' },
+      2: { mins: 10, text: '<strong>Semana 2 (Descarga):</strong> Haz <strong>3–4 rondas</strong> descansando <strong>90 s–2 min</strong> entre rondas para descargar tendones y sistema nervioso.' },
+      3: { mins: 12, text: '<strong>Semana 3 (AMRAP 12 min):</strong> Repite los 12 minutos buscando igualar o superar en 1 ronda la Semana 1 con técnica estricta.' },
+      4: { mins: 20, text: '<strong>Semana 4 (Test AMRAP 20 min):</strong> Prueba completa de 20 minutos para medir tu evolución real.' }
+    };
+
+    const FRIDAY_MOODS = {
+      fresco: {
+        label: 'Fresco / Reto de la semana',
+        summary: '<strong>Modo 1 (Fresco / Reto de la semana):</strong> Pino con Heel Pulls (3–4 × 10–20 s) + Reto Tom Holland con dominadas pronas (Sem 1/3: AMRAP 12 min; Sem 2 descarga: 3–4 rondas con 90 s–2 min; Sem 4 test: AMRAP 20 min) + Plancha lateral (2 × 30–40 s/lado).',
+        exercises: [
+          { id: 'vie-f-1', name: 'Pino con Heel Pulls', modality: 'Calistenia', sets: 4, reps: '10–20 s', restSec: 75, restLabel: '60–90 s', videoId: 'pino-pared', note: '3–4 intentos controlados presionando con los dedos para despegar talones.' },
+          { id: 'vie-f-2', name: 'Reto Tom Holland (5 dom. pronas + 10 flex. + 15 sent.)', modality: 'Calistenia', sets: 1, reps: 'Según semana', restSec: 120, restLabel: 'Según semana', videoId: 'dominadas-pronas', note: 'Sem 1 y 3: AMRAP 12 min · Sem 2: 3–4 rondas (90 s–2 min descanso) · Sem 4: AMRAP 20 min.' },
+          { id: 'vie-f-3', name: 'Plancha lateral', modality: 'Calistenia', sets: 2, reps: '30–40 s / lado', restSec: 60, restLabel: '60 s', videoId: 'plancha-rkc', note: '2 series por lado manteniendo la cadera elevada y alineada.' }
+        ]
+      },
+      pausado: {
+        label: 'Bien pero sin cronómetro a tope',
+        summary: '<strong>Modo 2 (Bien pero sin cronómetro a tope):</strong> Pino con Heel Pulls (3 × 10–15 s) + Circuito técnico pausado de 4–5 rondas (5 dominadas pronas limpias + 10 flexiones + 15 sentadillas al aire, descansando 60–90 s entre rondas sin apurar reloj) + 2–3 series ligeras de polea/hombro (RIR 2–3) o Plancha lateral.',
+        exercises: [
+          { id: 'vie-p-1', name: 'Pino con Heel Pulls', modality: 'Calistenia', sets: 3, reps: '10–15 s', restSec: 75, restLabel: '60–90 s', videoId: 'pino-pared', note: '3 series técnicas buscando control y despegue suave.' },
+          { id: 'vie-p-2', name: 'Circuito técnico pausado (5 dom. pronas + 10 flex. + 15 sent.)', modality: 'Calistenia', sets: 4, reps: '4–5 rondas (60–90 s)', restSec: 75, restLabel: '60–90 s', videoId: 'dominadas-pronas', note: 'Sin apurar reloj: descansa 60–90 s entre rondas y prioriza técnica limpia.' },
+          { id: 'vie-p-3', name: 'Polea/Hombro ligero (RIR 2–3) o Plancha lateral', modality: 'Polea', sets: 3, reps: '12–15 reps o 30 s', restSec: 60, restLabel: '60 s', videoId: 'face-pulls', note: '2–3 series ligeras de face pulls/polea o plancha lateral con margen (RIR 2–3).' }
+        ]
+      },
+      cansado: {
+        label: 'Cansado / Fatiga o carga articular',
+        summary: '<strong>Modo 3 (Cansado / Fatiga o carga articular):</strong> Pino suave de pecho a pared o apoyo (3 × 10–15 s sin fallo) + Core controlado (3 × 25–40 s plancha frontal/lateral o hollow body) + Movilidad y descarga (12–15 min de muñecas, hombros, cadera y cadena posterior).',
+        exercises: [
+          { id: 'vie-c-1', name: 'Pino suave de pecho a pared o apoyo', modality: 'Calistenia', sets: 3, reps: '10–15 s (sin fallo)', restSec: 60, restLabel: '60 s', videoId: 'pino-pared', note: 'Sin fatiga ni fallo; sal al primer signo de carga o pérdida de postura.' },
+          { id: 'vie-c-2', name: 'Core controlado (plancha frontal/lateral o hollow body)', modality: 'Calistenia', sets: 3, reps: '25–40 s', restSec: 60, restLabel: '60 s', videoId: 'hollow-body', note: '3 series controladas con respiración calmada y lumbar protegida.' },
+          { id: 'vie-c-3', name: 'Movilidad y descarga (muñecas, hombros, cadera y posterior)', modality: 'Calistenia', sets: 1, reps: '12–15 min', restSec: 0, restLabel: 'Continuo', videoId: 'plancha-rkc', note: '12–15 minutos suaves para descargar articulaciones antes del fin de semana.' }
+        ]
+      }
+    };
+
+    const DEFAULT_PRS = [
+      { id: 'pr-dom', name: 'Dominadas pronas estrictas', initial: '7 reps (85 kg)', current: '7', target: '9', unit: 'reps', baseNum: 7, goalNum: 9 },
+      { id: 'pr-fondos', name: 'Fondos en paralelas', initial: '8 reps', current: '8', target: '11', unit: 'reps', baseNum: 8, goalNum: 11 },
+      { id: 'pr-flex', name: 'Flexiones estrictas', initial: '10 reps', current: '11', target: '15', unit: 'reps', baseNum: 10, goalNum: 15 },
+      { id: 'pr-pino', name: 'Pino pecho a pared', initial: '15 s', current: '15', target: '30', unit: 'seg', baseNum: 15, goalNum: 30 },
+      { id: 'pr-tom', name: 'Reto Tom Holland (20 min)', initial: '9 rondas', current: '9', target: '10', unit: 'rondas', baseNum: 9, goalNum: 10 },
+      { id: 'pr-peso', name: 'Peso corporal (recomposición)', initial: '85.0 kg', current: '84.5', target: '82.5', unit: 'kg', baseNum: 85.0, goalNum: 82.5, inverse: true }
+    ];
+
+    // =========================================================================
+    // 4. ESTADO GLOBAL Y PERSISTENCIA EN LOCALSTORAGE
+    // =========================================================================
+    const LS_KEY = 'rutina85_hibrida_state_v2';
+    let appState = {
+      activeTab: 'rutina',
+      activeDay: 'lunes',
+      fridayMood: 'fresco', // 'fresco' | 'pausado' | 'cansado'
+      fridayWeek: 1,
+      warmupDone: {},
+      checkedSets: {},
+      videoFilter: 'Todos',
+      prs: JSON.parse(JSON.stringify(DEFAULT_PRS)),
+      logs: {}
+    };
+
+    let deferredInstallPrompt = null;
+    let restInterval = null;
+    let restLeft = 0;
+
+    let amrapInterval = null;
+    let amrapLeft = 12 * 60;
+    let amrapRunning = false;
+    let amrapRounds = 0;
+
+    function loadStorage() {
+      try {
+        const raw = localStorage.getItem(LS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState = { ...appState, ...parsed };
+        }
+      } catch (e) {
+        console.warn('Error cargando estado:', e);
+      }
+    }
+
+    function saveStorage() {
+      try {
+        localStorage.setItem(LS_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.warn('Error guardando estado:', e);
+      }
+    }
+
+    function showToast(text) {
+      const el = document.getElementById('toast-notification');
+      el.textContent = text;
+      el.classList.remove('hidden');
+      clearTimeout(el._tid);
+      el._tid = setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    function triggerTimerAlert() {
+      try {
+        if ('vibrate' in navigator) {
+          navigator.vibrate([200, 100, 200, 100, 300]);
+        }
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (AudioCtx) {
+          const ctx = new AudioCtx();
+          [0, 0.22, 0.44].forEach((offset, idx) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.value = idx === 2 ? 880 : 660;
+            gain.gain.setValueAtTime(0.18, ctx.currentTime + offset);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + offset + 0.18);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(ctx.currentTime + offset);
+            osc.stop(ctx.currentTime + offset + 0.19);
+          });
+        }
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 5. INSTALAR Y COMPARTIR
+    // =========================================================================
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      const banner = document.getElementById('native-install-banner');
+      if (banner) banner.classList.remove('hidden');
+    });
+
+    async function triggerNativeInstall() {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (choice && choice.outcome === 'accepted') {
+        showToast('📲 ¡App instalada en tu pantalla de inicio!');
+      }
+      deferredInstallPrompt = null;
+      document.getElementById('native-install-banner').classList.add('hidden');
+    }
+
+    function openInstallShareModal() {
+      document.getElementById('install-share-modal').classList.remove('hidden');
+    }
+
+    function closeInstallShareModal() {
+      document.getElementById('install-share-modal').classList.add('hidden');
+    }
+
+    function buildRoutineShareText() {
+      return [
+        '🏋️ RUTINA HÍBRIDA 85 KG (L–V Entreno · Sáb–Dom Descanso Activo)',
+        '• Lun: Pino pared + Dominadas pronas (4x4-6) + Remo máquina + Elev. laterales + Plancha RKC',
+        '• Mar: Prensa/Hack + Búlgaras + Ext. cuádriceps + Gemelos + Elev. colgado + Crunch polea',
+        '• Mié: Fondos (4x5-7) + Flexiones (3x10-14) + Press inclinado + Tríceps cuerda + Face pulls',
+        '• Jue: Curl femoral + Hip Thrust + Zancadas + Aductores + Gemelos sentado + Rueda ab.',
+        '• Vie: Modo adaptativo (Fresco/Reto · Bien sin cronómetro · Cansado/Descarga)',
+        '• Sáb–Dom: Descanso activo (caminata/patines suaves + movilidad) · Creatina: 7-8g L-V / 5-6g S-D'
+      ].join('\n');
+    }
+
+    async function shareAppOrRoutine() {
+      const shareText = buildRoutineShareText();
+      const url = window.location.href;
+      const isHttp = url.startsWith('http://') || url.startsWith('https://');
+      try {
+        if (navigator.share) {
+          const payload = { title: 'Rutina Híbrida 85 kg', text: shareText };
+          if (isHttp) payload.url = url;
+          await navigator.share(payload);
+          showToast('✓ Compartido');
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+      copyTextFallback(isHttp ? `${shareText}\n\n${url}` : shareText, '📋 Resumen copiado al portapapeles');
+    }
+
+    function copyTextFallback(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(msg || '📋 Copiado');
+      } catch (e) {
+        showToast('No se pudo copiar');
+      }
+      ta.remove();
+    }
+
+    function downloadPortableHTML() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Rutina_Hibrida_85kg.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('⬇ Archivo .html descargado');
+      } catch (e) {
+        showToast('Error al descargar');
+      }
+    }
+
+    // =========================================================================
+    // 6. NAVEGACIÓN INFERIOR (4 PESTAÑAS)
+    // =========================================================================
+    function switchBottomTab(tabId) {
+      appState.activeTab = tabId;
+      saveStorage();
+
+      ['rutina', 'videos', 'progreso', 'guia'].forEach(id => {
+        const view = document.getElementById(`tab-view-${id}`);
+        const btn = document.getElementById(`nav-btn-${id}`);
+        const isCurrent = id === tabId;
+        if (view) view.classList.toggle('hidden', !isCurrent);
+        if (btn) {
+          btn.className = isCurrent
+            ? 'nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer text-teal-400 bg-teal-500/10'
+            : 'nav-tab-item flex flex-col items-center justify-center py-1.5 rounded-xl transition cursor-pointer text-slate-400 hover:text-slate-200';
+        }
+      });
+
+      if (tabId === 'videos') renderVideosTab();
+      if (tabId === 'progreso') renderProgressTab();
+    }
+
+    // =========================================================================
+    // 7. PESTAÑA RUTINA Y VIERNES ADAPTATIVO
+    // =========================================================================
+    function getActiveExercisesForDay(dayObj) {
+      if (dayObj.id === 'viernes') {
+        const moodCfg = FRIDAY_MOODS[appState.fridayMood] || FRIDAY_MOODS.fresco;
+        return moodCfg.exercises;
+      }
+      return dayObj.exercises;
+    }
+
+    function renderDaySelector() {
+      const strip = document.getElementById('day-selector-strip');
+      strip.innerHTML = ROUTINE_DAYS.map(d => {
+        const active = d.id === appState.activeDay;
+        return `
+          <button
+            onclick="selectRoutineDay('${d.id}')"
+            class="py-2 rounded-xl text-xs font-extrabold text-center transition cursor-pointer border ${
+              active
+                ? 'bg-teal-500 text-slate-950 border-teal-400 shadow-md shadow-teal-500/20'
+                : 'bg-slate-950 text-slate-300 border-slate-800 hover:bg-slate-800'
+            }"
+          >
+            ${d.short}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectRoutineDay(dayId) {
+      appState.activeDay = dayId;
+      saveStorage();
+      renderDaySelector();
+      renderRoutineView();
+    }
+
+    function toggleWarmupAccordion() {
+      const body = document.getElementById('warmup-accordion-body');
+      const arrow = document.getElementById('warmup-arrow');
+      const open = body.classList.contains('hidden');
+      body.classList.toggle('hidden', !open);
+      arrow.classList.toggle('rotate-180', open);
+    }
+
+    function renderWarmupBlock() {
+      const done = WARMUP_BLOCKS.filter(b => !!appState.warmupDone[b.id]).length;
+      document.getElementById('warmup-badge-count').textContent = `${done}/${WARMUP_BLOCKS.length}`;
+      document.getElementById('warmup-items-grid').innerHTML = WARMUP_BLOCKS.map(b => {
+        const isChecked = !!appState.warmupDone[b.id];
+        return `
+          <button
+            onclick="toggleWarmupCheck('${b.id}')"
+            class="p-2.5 rounded-xl border text-left transition cursor-pointer flex items-start gap-2.5 ${
+              isChecked
+                ? 'bg-teal-500/15 border-teal-500/40 text-teal-100'
+                : 'bg-slate-950 border-slate-800 hover:border-slate-700 text-slate-200'
+            }"
+          >
+            <span class="w-4 h-4 rounded flex items-center justify-center text-[10px] font-black shrink-0 mt-0.5 ${
+              isChecked ? 'bg-teal-500 text-slate-950' : 'border border-slate-600 text-transparent'
+            }">✓</span>
+            <div>
+              <p class="text-xs font-extrabold ${isChecked ? 'line-through text-teal-300' : 'text-white'}">${b.title}</p>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">${b.desc}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleWarmupCheck(id) {
+      appState.warmupDone[id] = !appState.warmupDone[id];
+      saveStorage();
+      renderWarmupBlock();
+    }
+
+    function getModalityBadgeClass(modality) {
+      switch (modality) {
+        case 'Calistenia': return 'bg-teal-500/15 text-teal-300 border-teal-500/30';
+        case 'Máquina': return 'bg-sky-500/15 text-sky-300 border-sky-500/30';
+        case 'Polea': return 'bg-indigo-500/15 text-indigo-300 border-indigo-500/30';
+        case 'Híbrido': return 'bg-amber-400/15 text-amber-300 border-amber-400/30';
+        default: return 'bg-slate-800 text-slate-300 border-slate-700';
+      }
+    }
+
+    function toggleExerciseCheckbox(exId, setIdx, totalSets) {
+      if (!appState.checkedSets[exId]) {
+        appState.checkedSets[exId] = Array(totalSets).fill(false);
+      }
+      appState.checkedSets[exId][setIdx] = !appState.checkedSets[exId][setIdx];
+      saveStorage();
+      renderRoutineView();
+    }
+
+    function resetCurrentDayChecks() {
+      const dayObj = ROUTINE_DAYS.find(d => d.id === appState.activeDay);
+      if (!dayObj) return;
+      getActiveExercisesForDay(dayObj).forEach(ex => delete appState.checkedSets[ex.id]);
+      saveStorage();
+      renderRoutineView();
+      showToast('Series del día reiniciadas');
+    }
+
+    function selectFridayMood(moodKey) {
+      if (!FRIDAY_MOODS[moodKey]) return;
+      appState.fridayMood = moodKey;
+      saveStorage();
+      renderRoutineView();
+      showToast(`Viernes: ${FRIDAY_MOODS[moodKey].label}`);
+    }
+
+    function renderFridayAdaptivePanel() {
+      const mood = appState.fridayMood || 'fresco';
+      document.querySelectorAll('.f-mood-btn').forEach(btn => {
+        const m = btn.getAttribute('data-mood');
+        btn.className = m === mood
+          ? 'f-mood-btn p-3 rounded-xl border text-left transition cursor-pointer bg-teal-500 text-slate-950 border-teal-400 shadow-md shadow-teal-500/20'
+          : 'f-mood-btn p-3 rounded-xl border text-left transition cursor-pointer bg-slate-950 text-slate-200 border-slate-800 hover:border-slate-700';
+      });
+
+      const amrapBox = document.getElementById('friday-amrap-controls');
+      amrapBox.classList.toggle('hidden', mood !== 'fresco');
+      if (mood === 'fresco') {
+        setFridayWeek(appState.fridayWeek, false);
+      }
+
+      document.getElementById('friday-mood-summary').innerHTML = FRIDAY_MOODS[mood].summary;
+    }
+
+    function renderRoutineView() {
+      const dayObj = ROUTINE_DAYS.find(d => d.id === appState.activeDay) || ROUTINE_DAYS[0];
+      const exercises = getActiveExercisesForDay(dayObj);
+      document.getElementById('day-creatine-pill').textContent = dayObj.creatine;
+
+      let totalSets = 0;
+      let doneSets = 0;
+      exercises.forEach(ex => {
+        totalSets += ex.sets;
+        const arr = appState.checkedSets[ex.id] || [];
+        doneSets += arr.filter(Boolean).length;
+      });
+      const pct = totalSets > 0 ? Math.round((doneSets / totalSets) * 100) : 0;
+
+      const focusLabel = dayObj.id === 'viernes'
+        ? `Viernes · ${(FRIDAY_MOODS[appState.fridayMood] || FRIDAY_MOODS.fresco).label}`
+        : dayObj.focus;
+
+      document.getElementById('day-overview-card').innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap mb-1">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider bg-teal-500/15 text-teal-400 border border-teal-500/30">
+                ${focusLabel}
+              </span>
+              <span class="text-[11px] font-bold text-amber-300">${dayObj.creatine}</span>
+            </div>
+            <h2 class="text-base sm:text-xl font-black text-white">${dayObj.title}</h2>
+            <p class="text-xs text-slate-400 mt-0.5">${dayObj.subtitle}</p>
+          </div>
+
+          <div class="flex items-center gap-2.5 self-start sm:self-center bg-slate-950 px-3 py-2 rounded-xl border border-slate-800">
+            <div>
+              <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Sesión</span>
+              <span class="text-xs sm:text-sm font-black text-teal-400">${doneSets}/${totalSets} series (${pct}%)</span>
+            </div>
+            ${doneSets > 0 ? `
+              <button onclick="resetCurrentDayChecks()" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold flex items-center justify-center cursor-pointer" title="Reiniciar series">↺</button>
+            ` : ''}
+          </div>
+        </div>
+        <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden mt-3">
+          <div class="h-full bg-gradient-to-r from-teal-500 to-amber-400 transition-all duration-300" style="width: ${pct}%"></div>
+        </div>
+      `;
+
+      const fridayPanel = document.getElementById('friday-adaptive-panel');
+      if (dayObj.id === 'viernes') {
+        fridayPanel.classList.remove('hidden');
+        renderFridayAdaptivePanel();
+      } else {
+        fridayPanel.classList.add('hidden');
+      }
+
+      const container = document.getElementById('day-exercises-container');
+      container.innerHTML = exercises.map((ex, i) => {
+        const checkedArr = appState.checkedSets[ex.id] || Array(ex.sets).fill(false);
+        const setPills = Array.from({ length: ex.sets }).map((_, idx) => {
+          const isDone = !!checkedArr[idx];
+          return `
+            <button
+              onclick="toggleExerciseCheckbox('${ex.id}', ${idx}, ${ex.sets})"
+              class="flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-extrabold transition cursor-pointer ${
+                isDone
+                  ? 'bg-teal-500/20 border-teal-500 text-teal-300'
+                  : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700 hover:text-white'
+              }"
+            >
+              <span class="w-4 h-4 rounded flex items-center justify-center text-[10px] ${
+                isDone ? 'bg-teal-500 text-slate-950 font-black' : 'border border-slate-600'
+              }">${isDone ? '✓' : ''}</span>
+              <span>S${idx + 1}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <article class="p-4 sm:p-5 rounded-2xl bg-slate-900/95 border border-slate-800 hover:border-slate-700 transition shadow-md">
+            <div class="flex items-start justify-between gap-2.5">
+              <div class="flex items-start gap-2.5">
+                <span class="w-7 h-7 rounded-xl bg-slate-950 border border-slate-800 text-teal-400 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  ${i + 1}
+                </span>
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold border mb-1 ${getModalityBadgeClass(ex.modality)}">
+                    ${ex.modality}
+                  </span>
+                  <h3 class="text-sm sm:text-base font-extrabold text-white leading-snug">${ex.name}</h3>
+                </div>
+              </div>
+
+              ${ex.restSec > 0 ? `
+                <button
+                  onclick="startRestTimer(${ex.restSec}, '${ex.name.replace(/'/g, "\\'")}')"
+                  class="shrink-0 px-2.5 py-1.5 rounded-xl bg-slate-950 hover:bg-teal-500/20 text-teal-300 border border-slate-800 text-[11px] font-extrabold transition cursor-pointer"
+                >
+                  ⏱ ${ex.restLabel}
+                </button>
+              ` : ''}
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 mt-3 p-2.5 rounded-xl bg-slate-950 border border-slate-800/80 text-center">
+              <div>
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Series</span>
+                <span class="text-xs sm:text-sm font-black text-white">${ex.sets}</span>
+              </div>
+              <div class="border-x border-slate-800">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Reps / Tiempo</span>
+                <span class="text-xs sm:text-sm font-black text-teal-400">${ex.reps}</span>
+              </div>
+              <div>
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold">Descanso</span>
+                <span class="text-xs sm:text-sm font-black text-amber-300">${ex.restLabel}</span>
+              </div>
+            </div>
+
+            <p class="mt-2.5 text-xs text-slate-300 leading-relaxed">
+              <strong class="text-teal-400">Clave:</strong> ${ex.note}
+            </p>
+
+            <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${setPills}
+              </div>
+              <button
+                onclick="openExerciseVideo('${ex.videoId}')"
+                class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-950 hover:bg-teal-500/20 text-teal-300 border border-slate-800 text-[11px] font-extrabold transition cursor-pointer"
+              >
+                <span>▶ Vídeo técnica</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 8. TEMPORIZADOR Y AMRAP
+    // =========================================================================
+    function formatTimeMMSS(sec) {
+      const m = Math.floor(Math.max(0, sec) / 60);
+      const s = Math.max(0, sec) % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function startRestTimer(seconds, label) {
+      clearInterval(restInterval);
+      restLeft = seconds;
+      document.getElementById('rest-timer-label').textContent = label || 'Descanso:';
+      const clock = document.getElementById('rest-timer-clock');
+      const dot = document.getElementById('rest-pulse-dot');
+      clock.textContent = formatTimeMMSS(restLeft);
+      clock.className = 'text-sm font-black font-mono text-teal-400';
+      dot.className = 'w-2 h-2 rounded-full bg-teal-400 animate-ping shrink-0';
+
+      restInterval = setInterval(() => {
+        restLeft--;
+        if (restLeft <= 0) {
+          clearInterval(restInterval);
+          restLeft = 0;
+          clock.textContent = '00:00';
+          clock.className = 'text-sm font-black font-mono text-amber-400';
+          dot.className = 'w-2 h-2 rounded-full bg-amber-400 shrink-0';
+          document.getElementById('rest-timer-label').textContent = '¡Listo!';
+          triggerTimerAlert();
+          showToast('⏱ ¡Tiempo de descanso terminado!');
+        } else {
+          clock.textContent = formatTimeMMSS(restLeft);
+        }
+      }, 1000);
+    }
+
+    function stopRestTimer() {
+      clearInterval(restInterval);
+      restLeft = 0;
+      document.getElementById('rest-timer-label').textContent = 'Descanso:';
+      const clock = document.getElementById('rest-timer-clock');
+      clock.textContent = '00:00';
+      clock.className = 'text-sm font-black font-mono text-white';
+      document.getElementById('rest-pulse-dot').className = 'w-2 h-2 rounded-full bg-teal-400 shrink-0';
+    }
+
+    function setFridayWeek(wk, resetClock = true) {
+      appState.fridayWeek = wk;
+      saveStorage();
+      const cfg = FRIDAY_WEEKS[wk] || FRIDAY_WEEKS[1];
+
+      document.querySelectorAll('.fw-btn').forEach(btn => {
+        const val = Number(btn.getAttribute('data-fw'));
+        btn.className = val === wk
+          ? 'fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer bg-amber-400 text-slate-950'
+          : 'fw-btn px-2.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer bg-slate-900 text-slate-300 border border-slate-800';
+      });
+
+      document.getElementById('friday-week-info').innerHTML = cfg.text;
+
+      if (resetClock) {
+        clearInterval(amrapInterval);
+        amrapRunning = false;
+        amrapLeft = cfg.mins * 60;
+        document.getElementById('amrap-play-btn').textContent = '▶ Iniciar';
+        document.getElementById('amrap-timer-text').textContent = formatTimeMMSS(amrapLeft);
+      }
+    }
+
+    function adjustAmrapRounds(delta) {
+      amrapRounds = Math.max(0, amrapRounds + delta);
+      document.getElementById('amrap-rounds-text').textContent = String(amrapRounds);
+    }
+
+    function toggleAmrapTimer() {
+      const btn = document.getElementById('amrap-play-btn');
+      if (amrapRunning) {
+        clearInterval(amrapInterval);
+        amrapRunning = false;
+        btn.textContent = '▶ Reanudar';
+      } else {
+        amrapRunning = true;
+        btn.textContent = '⏸ Pausar';
+        amrapInterval = setInterval(() => {
+          amrapLeft--;
+          if (amrapLeft <= 0) {
+            clearInterval(amrapInterval);
+            amrapRunning = false;
+            amrapLeft = 0;
+            btn.textContent = '▶ Iniciar';
+            document.getElementById('amrap-timer-text').textContent = '00:00';
+            triggerTimerAlert();
+            showToast(`🔥 ¡AMRAP completado! ${amrapRounds} rondas`);
+          } else {
+            document.getElementById('amrap-timer-text').textContent = formatTimeMMSS(amrapLeft);
+          }
+        }, 1000);
+      }
+    }
+
+    function resetAmrapTimer() {
+      clearInterval(amrapInterval);
+      amrapRunning = false;
+      amrapRounds = 0;
+      const mins = (FRIDAY_WEEKS[appState.fridayWeek] || FRIDAY_WEEKS[1]).mins;
+      amrapLeft = mins * 60;
+      document.getElementById('amrap-play-btn').textContent = '▶ Iniciar';
+      document.getElementById('amrap-timer-text').textContent = formatTimeMMSS(amrapLeft);
+      document.getElementById('amrap-rounds-text').textContent = '0';
+    }
+
+    function saveAmrapToProgress() {
+      const wkKey = `W${appState.fridayWeek}_vie-f-2`;
+      const mins = (FRIDAY_WEEKS[appState.fridayWeek] || FRIDAY_WEEKS[1]).mins;
+      appState.logs[wkKey] = {
+        load: `${mins} min`,
+        s1: `${amrapRounds} rondas`,
+        s2: '',
+        s3: '',
+        s4: ''
+      };
+      if (mins === 20 && amrapRounds > 0) {
+        const tomPr = appState.prs.find(p => p.id === 'pr-tom');
+        if (tomPr) tomPr.current = String(amrapRounds);
+      }
+      saveStorage();
+      showToast(`💾 Guardado: ${amrapRounds} rondas (${mins} min)`);
+    }
+
+    // =========================================================================
+    // 9. PESTAÑA VÍDEOS
+    // =========================================================================
+    function openExerciseVideo(videoId) {
+      appState.videoFilter = 'Todos';
+      saveStorage();
+      switchBottomTab('videos');
+      setTimeout(() => {
+        const card = document.getElementById(`vid-card-${videoId}`);
+        if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 100);
+    }
+
+    function setVideoFilter(filterName) {
+      appState.videoFilter = filterName;
+      saveStorage();
+      renderVideosTab();
+    }
+
+    function renderVideosTab() {
+      const categories = ['Todos', 'Torso', 'Pierna', 'Pino y Core', 'Calistenia', 'Máquina', 'Polea', 'Híbrido'];
+      document.getElementById('video-filters-bar').innerHTML = categories.map(cat => {
+        const active = appState.videoFilter === cat;
+        return `
+          <button
+            onclick="setVideoFilter('${cat}')"
+            class="px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition cursor-pointer border ${
+              active
+                ? 'bg-teal-500 text-slate-950 border-teal-400'
+                : 'bg-slate-950 text-slate-300 border-slate-800 hover:bg-slate-800'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+
+      const list = VIDEOS_DB.filter(v => appState.videoFilter === 'Todos' || v.group === appState.videoFilter || v.modality === appState.videoFilter);
+      document.getElementById('videos-cards-grid').innerHTML = list.map(v => `
+        <article id="vid-card-${v.id}" class="p-4 rounded-2xl bg-slate-900/95 border border-slate-800 flex flex-col justify-between space-y-3 shadow-md">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-slate-950 text-teal-400 border border-slate-800">${v.group}</span>
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold border ${getModalityBadgeClass(v.modality)}">${v.modality}</span>
+              </div>
+              <a
+                href="https://www.youtube.com/watch?v=${v.ytId}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-[11px] font-extrabold text-amber-300 hover:text-amber-200 whitespace-nowrap"
+              >
+                YouTube ↗
+              </a>
+            </div>
+            <h3 class="text-sm sm:text-base font-extrabold text-white">${v.title}</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">${v.tip}</p>
+          </div>
+
+          <div class="space-y-2">
+            <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black border border-slate-800">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/${v.ytId}?rel=0"
+                title="${v.title}"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+            ${v.altYtId ? `
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-[11px]">
+                <span class="text-slate-400">Vídeo variante / progresión:</span>
+                <a
+                  href="https://www.youtube.com/watch?v=${v.altYtId}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-teal-400 hover:text-teal-300 font-extrabold"
+                >
+                  Ver variante en YouTube ↗
+                </a>
+              </div>
+            ` : ''}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 10. PESTAÑA PROGRESO Y EXPORTACIÓN
+    // =========================================================================
+    function computePrPercent(pr) {
+      const cur = parseFloat(pr.current);
+      if (isNaN(cur)) return 0;
+      if (pr.inverse) {
+        if (cur <= pr.goalNum) return 100;
+        if (cur >= pr.baseNum) return 15;
+        return Math.min(100, Math.max(10, Math.round(((pr.baseNum - cur) / (pr.baseNum - pr.goalNum)) * 100)));
+      }
+      if (cur >= pr.goalNum) return 100;
+      return Math.min(100, Math.max(10, Math.round((cur / pr.goalNum) * 100)));
+    }
+
+    function updatePrCurrent(idx, val) {
+      if (appState.prs[idx]) {
+        appState.prs[idx].current = val;
+        saveStorage();
+        renderPrBenchmarks();
+      }
+    }
+
+    function renderPrBenchmarks() {
+      document.getElementById('pr-benchmarks-grid').innerHTML = appState.prs.map((pr, idx) => {
+        const pct = computePrPercent(pr);
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs sm:text-sm font-extrabold text-white">${pr.name}</p>
+              <span class="text-[11px] font-black text-teal-400">${pct}%</span>
+            </div>
+
+            <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-teal-500 to-amber-400 transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+
+            <div class="flex items-center justify-between text-[11px] text-slate-400">
+              <span>Inicial: <strong class="text-slate-200">${pr.initial}</strong></span>
+              <span>Objetivo: <strong class="text-amber-300">${pr.target} ${pr.unit}</strong></span>
+            </div>
+
+            <div class="flex items-center gap-2 pt-0.5">
+              <label class="text-[11px] font-bold text-teal-400 shrink-0">Actual (${pr.unit}):</label>
+              <input
+                type="text"
+                value="${pr.current}"
+                onchange="updatePrCurrent(${idx}, this.value)"
+                class="w-full bg-slate-900 border border-slate-700 focus:border-teal-500 rounded-lg px-2.5 py-1 text-xs font-extrabold text-white focus:outline-none"
+              />
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function updateSeriesLog(logKey, field, val) {
+      if (!appState.logs[logKey]) {
+        appState.logs[logKey] = { load: '', s1: '', s2: '', s3: '', s4: '' };
+      }
+      appState.logs[logKey][field] = val;
+      saveStorage();
+      updateSessionVolumeSummary();
+    }
+
+    function updateSessionVolumeSummary() {
+      const wk = document.getElementById('prog-week-select').value;
+      const dayId = document.getElementById('prog-day-select').value;
+      const dayObj = ROUTINE_DAYS.find(d => d.id === dayId);
+      if (!dayObj) return;
+      const exList = getActiveExercisesForDay(dayObj);
+
+      let totalRepsOrSec = 0;
+      let totalTonnageKg = 0;
+
+      exList.forEach(ex => {
+        const entry = appState.logs[`${wk}_${ex.id}`] || {};
+        const loadNum = parseFloat(entry.load) || 0;
+        ['s1', 's2', 's3', 's4'].forEach(sField => {
+          const repNum = parseFloat(entry[sField]) || 0;
+          totalRepsOrSec += repNum;
+          if (loadNum > 0 && repNum > 0) totalTonnageKg += loadNum * repNum;
+        });
+      });
+
+      document.getElementById('session-volume-banner').innerHTML = `
+        <span class="font-bold text-slate-300">Resumen ${wk} · ${dayObj.short}:</span>
+        <div class="flex items-center gap-3">
+          <span class="text-teal-400 font-extrabold">Reps/Seg totales: ${totalRepsOrSec}</span>
+          <span class="text-amber-300 font-extrabold">Volumen carga: ${Math.round(totalTonnageKg)} kg</span>
+        </div>
+      `;
+    }
+
+    function renderProgressLogger() {
+      const wk = document.getElementById('prog-week-select').value;
+      const dayId = document.getElementById('prog-day-select').value;
+      const dayObj = ROUTINE_DAYS.find(d => d.id === dayId) || ROUTINE_DAYS[0];
+      const exList = getActiveExercisesForDay(dayObj);
+
+      updateSessionVolumeSummary();
+
+      document.getElementById('progress-logger-list').innerHTML = exList.map(ex => {
+        const key = `${wk}_${ex.id}`;
+        const entry = appState.logs[key] || { load: '', s1: '', s2: '', s3: '', s4: '' };
+        const exVol = [entry.s1, entry.s2, entry.s3, entry.s4].reduce((acc, v) => acc + (parseFloat(v) || 0), 0);
+
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs sm:text-sm font-extrabold text-white">${ex.name}</p>
+                <span class="text-[11px] text-slate-400">Meta: ${ex.sets} × ${ex.reps}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-md bg-slate-900 border border-slate-800 text-[11px] font-bold text-teal-400">
+                Total: ${exVol}
+              </span>
+            </div>
+
+            <div class="grid grid-cols-5 gap-1.5">
+              <div>
+                <label class="block text-[10px] text-amber-300 font-bold mb-0.5">Kg / Seg</label>
+                <input
+                  type="text"
+                  placeholder="0"
+                  value="${entry.load || ''}"
+                  oninput="updateSeriesLog('${key}', 'load', this.value)"
+                  class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-lg px-2 py-1.5 text-xs font-bold text-white text-center focus:outline-none"
+                />
+              </div>
+              ${[1, 2, 3, 4].map(n => `
+                <div>
+                  <label class="block text-[10px] text-slate-400 font-bold mb-0.5">Serie ${n}</label>
+                  <input
+                    type="text"
+                    placeholder="-"
+                    value="${entry['s' + n] || ''}"
+                    oninput="updateSeriesLog('${key}', 's${n}', this.value)"
+                    class="w-full bg-slate-900 border border-slate-700 focus:border-teal-500 rounded-lg px-2 py-1.5 text-xs font-bold text-white text-center focus:outline-none"
+                  />
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderProgressTab() {
+      renderPrBenchmarks();
+      renderProgressLogger();
+    }
+
+    function copyProgressSummary() {
+      const lines = ['📈 PROGRESO RUTINA HÍBRIDA 85 KG'];
+      appState.prs.forEach(p => {
+        lines.push(`• ${p.name}: ${p.current} ${p.unit} (Objetivo: ${p.target} ${p.unit})`);
+      });
+      copyTextFallback(lines.join('\n'), '📋 Resumen de marcas copiado');
+    }
+
+    function exportProgressJSON() {
+      try {
+        const dataStr = JSON.stringify({
+          exportedAt: new Date().toISOString(),
+          fridayMood: appState.fridayMood,
+          prs: appState.prs,
+          logs: appState.logs,
+          checkedSets: appState.checkedSets
+        }, null, 2);
+        const blob = new Blob([dataStr], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'progreso_rutina_85kg.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('⬇ Datos exportados en JSON');
+      } catch (e) {
+        showToast('Error al exportar datos');
+      }
+    }
+
+    function resetProgressData() {
+      appState.prs = JSON.parse(JSON.stringify(DEFAULT_PRS));
+      appState.logs = {};
+      saveStorage();
+      renderProgressTab();
+      showToast('Registro de progreso reiniciado');
+    }
+
+    // =========================================================================
+    // 11. INICIALIZACIÓN
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadStorage();
+      renderDaySelector();
+      renderWarmupBlock();
+      renderRoutineView();
+      switchBottomTab(appState.activeTab);
+    });
+  </script>
+</body>
+</html>
